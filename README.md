@@ -5,28 +5,29 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=F78C6C&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Coffee+with+sugar+%E2%98%95;Life+is+bitter%2C+coffee+with+sugar;Code+with+passion%2C+ship+with+precision" alt="Typing SVG" />
   </a>
 
-  <p align="center">
+  <p>
     <strong>☕ 热爱并乐意钻研底层系统架构、AI 应用与智能体开发的探索者</strong>
   </p>
 
-  <p align="center">
-    <img src="https://img.shields.io/badge/Language-C%2F%2B%2B17%2F20-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C/C++" />
-    <img src="https://img.shields.io/badge/Platform-Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-    <img src="https://img.shields.io/badge/Build-CMake-064F8C?style=flat-square&logo=cmake&logoColor=white" alt="CMake" />
+  <p>
+    <img src="https://img.shields.io/badge/Focus-Multi--Agent-0D9488?style=flat-square&labelColor=24292F" alt="Focus: Multi-Agent" />
+    <img src="https://img.shields.io/badge/Build-Local--First%20AI-3B82F6?style=flat-square&labelColor=24292F" alt="Build: Local-First AI" />
+    <img src="https://img.shields.io/badge/Edge-On--Device%20ML-EA580C?style=flat-square&labelColor=24292F" alt="Edge: On-Device ML" />
   </p>
-  
-<div align="center">
-  <table border="0">
-    <tr>
-      <td>
-        <img src="https://github-stats-extended.vercel.app/api?username=Chino0w0&show_icons=true&include_all_commits=true" alt="GitHub Stats" />
-      </td>
-      <td>
-        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Chino0w0&layout=compact&forks=true&langs_count=8" alt="Most Used Languages" />
-      </td>
-    </tr>
-  </table>
-</div>
+
+  <p>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Chino0w0&show_icons=true&include_all_commits=true&theme=github_dark&border_radius=8" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Chino0w0&show_icons=true&include_all_commits=true&theme=default&border_radius=8" />
+      <img height="165" src="https://github-stats-extended.vercel.app/api?username=Chino0w0&show_icons=true&include_all_commits=true&border_radius=8" alt="GitHub Stats" />
+    </picture>
+    &nbsp;
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Chino0w0&layout=compact&forks=false&langs_count=8&theme=github_dark&border_radius=8" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Chino0w0&layout=compact&forks=false&langs_count=8&theme=default&border_radius=8" />
+      <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Chino0w0&layout=compact&forks=false&langs_count=8&border_radius=8" alt="Most Used Languages" />
+    </picture>
+  </p>
 
 </div>
 
@@ -48,6 +49,8 @@ Hobbies:
   - "Reverse Engineering 🔍"
   - "Coffee Brewing ☕"
 ```
+
+<br />
 
 <div align="center">
   <picture>
